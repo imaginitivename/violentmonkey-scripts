@@ -1,8 +1,8 @@
 # violentmonkey-scripts
 
-A small collection of userscripts for [Violentmonkey](https://violentmonkey.github.io/) (they should also work in Tampermonkey). Each site has its own folder.
+userscripts for [Violentmonkey](https://violentmonkey.github.io/) (should also work in Tampermonkey). Each site has its own folder.
 
-> **AI disclosure:** these scripts were written with the help of Claude (Anthropic's AI assistant). I've tested and use them myself, but please read the code before installing, as you should with any userscript.
+> **AI disclosure:** scripts written with the help of Claude (Anthropic's AI assistant). Tested and used myself, please read code before installing.
 
 ## Scripts
 
